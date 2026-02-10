@@ -1,0 +1,197 @@
+/* ================= LUXURY HERO SECTION ================= */
+.home-hero {
+  background: linear-gradient(135deg, #000000, #1a1a1a, #2b2b2b);
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.home-hero::before {
+  content: "";
+  background: url("https://static.vecteezy.com/system/resources/previews/044/637/762/original/3d-rendering-of-a-perfume-bottles-on-transparent-background-png.png") no-repeat center;
+  background-size: contain;
+  position: absolute;
+  right: 5%;
+  top: 10%;
+  width: 420px;
+  height: 420px;
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+/* Overlay for content */
+.hero-overlay {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 80px;
+  z-index: 2;
+  flex-direction: column;
+}
+
+/* HERO TEXT */
+.hero-title {
+  font-size: 4rem;
+  font-weight: bold;
+  color: gold;
+  letter-spacing: 3px;
+  text-shadow: 0 0 20px rgba(255,215,0,0.7);
+  margin-bottom: 20px;
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  color: white;
+  margin-bottom: 30px;
+  max-width: 500px;
+}
+
+/* LUXURY BUTTON */
+.hero-btn {
+  background: gold;
+  color: black;
+  padding: 14px 40px;
+  border-radius: 30px;
+  font-weight: bold;
+  border: none;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background: black;
+  color: gold;
+  border: 1px solid gold;
+}
+
+/* ================= PREMIUM PERFUME SECTION ================= */
+.premium-section {
+  background: #111;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2.8rem;
+  font-weight: bold;
+  color: gold;
+  margin-bottom: 50px;
+}
+
+/* Cards layout */
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* Luxury Glass Cards */
+.premium-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  width: 270px;
+  padding: 20px;
+  border-radius: 20px;
+  border: 1px solid gold;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.premium-card:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 25px 50px rgba(255, 215, 0, 0.4);
+}
+
+.premium-card img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+/* Center perfume title */
+.perfume-title {
+  text-align: center;
+  font-weight: bold;
+  margin-top: 15px;
+  font-size: 1.25rem;
+  color: gold;
+}
+
+.premium-card p {
+  color: #f0f0f0;
+  font-size: 0.95rem;
+  margin-top: 8px;
+  text-align: center;
+}
+
+/* ================= REGISTER SECTION ================= */
+.register-section {
+  background: gold;
+  padding: 70px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.register-section h2 {
+  color: black;
+  font-weight: bold;
+  font-size: 2.2rem;
+}
+
+.register-btn {
+  background: black;
+  color: gold;
+  padding: 16px 45px;
+  border-radius: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.register-btn:hover {
+  background: white;
+  color: black;
+  border: 1px solid gold;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+  .home-hero::before {
+    width: 300px;
+    height: 300px;
+    right: 2%;
+    top: 15%;
+  }
+
+  .hero-title {
+    font-size: 3rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .card-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .home-hero::before {
+    display: none;
+  }
+
+  .hero-overlay {
+    align-items: center;
+    text-align: center;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
